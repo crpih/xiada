@@ -1,6 +1,7 @@
 test/galician_xiada/output/*_new.xml
 test/spanish_eslora/output/*_new.xml
 *.db
+/*.gz
 log
 *.log
 *.gem
